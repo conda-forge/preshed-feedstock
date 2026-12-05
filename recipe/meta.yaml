@@ -1,12 +1,12 @@
-{% set version = "3.0.13" %}
+{% set version = "3.0.16" %}
 
 package:
   name: preshed
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/preshed/preshed-{{ version }}.tar.gz
-  sha256: d75f718bbfd97e992f7827e0fa7faf6a91bdd9c922d5baa4b50d62731396cb89
+  url: https://files.pythonhosted.org/packages/source/p/preshed/preshed-{{ version }}.tar.gz
+  sha256: 54b106e850a40dd1e2a9b03f191e1dc7198dcdafcacdc08fbc2c708db6ad14fd
 
 build:
   number: 0
